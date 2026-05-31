@@ -1,0 +1,62 @@
+/* Light Theme */
+QWidget {
+    background-color: #f4f6f9;
+    color: #333333;
+    font-family: 'Segoe UI', sans-serif;
+    font-size: 14px;
+}
+
+QPushButton {
+    background-color: #0066cc;
+    color: white;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 4px;
+    font-weight: bold;
+}
+QPushButton:hover {
+    background-color: #0055aa;
+}
+QPushButton:pressed {
+    background-color: #004488;
+}
+
+QLineEdit, QComboBox, QDateEdit, QTextEdit {
+    background-color: white;
+    border: 1px solid #cccccc;
+    padding: 8px;
+    border-radius: 4px;
+}
+QLineEdit:focus, QComboBox:focus, QDateEdit:focus, QTextEdit:focus {
+    border: 1px solid #0066cc;
+}
+
+/* Sidebar */
+#Sidebar {
+    background-color: #ffffff;
+    border-right: 1px solid #e0e0e0;
+}
+#Sidebar QPushButton {
+    background-color: transparent;
+    color: #555555;
+    text-align: left;
+    padding: 12px 20px;
+    border-radius: 0;
+    font-weight: normal;
+}
+#Sidebar QPushButton:hover {
+    background-color: #f0f4f8;
+    color: #0066cc;
+}
+#Sidebar QPushButton:checked {
+    background-color: #e6f0fa;
+    color: #0066cc;
+    border-left: 4px solid #0066cc;
+    font-weight: bold;
+}
+
+QLabel#HeaderLabel {
+    font-size: 24px;
+    font-weight: bold;
+    color: #1a1a1a;
+}
